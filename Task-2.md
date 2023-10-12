@@ -1,0 +1,2 @@
+### For the second task I worked on the 'standard-library' branch.
+In the 'activityMonitor.js' file, I created a function that outputs the process name, CPU and memory usage of the running system and also gets the date (unix format). Then, with a setInterval, the function is called every 100 milliseconds. With another setInterval, the output and date are appended to the file 'activityMonitor.log' every minute. If the file doesn't exist, it will be created. With the os module, the function checks the operating system type and runs a command depending on that.
